@@ -1,11 +1,13 @@
 // Footer year
-document.getElementById("year").textContent = new Date().getFullYear();
+const year = document.getElementById("year");
+if (year) year.textContent = new Date().getFullYear();
 
 // Typing effect in the hero: cycles through the words in data-words
 const typed = document.querySelector(".typed");
-const words = typed.dataset.words.split("|");
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+if (typed) {
+const words = typed.dataset.words.split("|");
 if (reduceMotion) {
   typed.textContent = words[0];
 } else {
@@ -21,6 +23,7 @@ if (reduceMotion) {
     setTimeout(tick, delay);
   }
   tick();
+}
 }
 
 // Fade sections in as you scroll to them
