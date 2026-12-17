@@ -159,8 +159,14 @@ main { max-width: 1100px; margin: 0 auto; padding: 0 clamp(1rem, 5vw, 2rem); }
 /* ===== Sub-pages (automotive, hardware) ===== */
 .page-top { padding-top: 3rem; }
 .page-title { font-size: clamp(2rem, 6vw, 3.6rem); font-weight: 900; text-transform: uppercase; margin-bottom: 1rem; }
-.back { display: inline-block; margin-bottom: 1.5rem; font-family: var(--font-mono); font-size: 0.95rem; }
-.back:hover { color: var(--yellow); }
+.back {
+  display: inline-block; margin-bottom: 2rem; padding: 0.7rem 1.4rem;
+  font-family: var(--font-head); font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em;
+  color: var(--bg); background: var(--yellow);
+  clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px));
+  transition: transform 0.15s, background 0.2s;
+}
+.back:hover { background: var(--cyan); transform: translateX(-3px); }
 
 /* ===== Timeline ===== */
 .timeline { display: grid; gap: 1.2rem; border-left: 1px dashed var(--line); padding-left: 1.4rem; }
