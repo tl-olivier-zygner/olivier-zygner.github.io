@@ -18,10 +18,8 @@
     <a href="#top" class="nav__logo">OZ<span>_</span></a>
     <nav>
       <ul class="nav__links">
-        <li><a href="#work">Work</a></li>
-        <li><a href="#build">Build</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#passions">Passions</a></li>
+        <li><a href="/automotive/">Automotive</a></li>
+        <li><a href="/hardware/">Hardware</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -183,54 +181,21 @@
           <h4>Platforms & cloud</h4>
           <div class="chips"><span>AWS fundamentals</span><span>Jira</span><span>Zendesk</span><span>APIs</span><span>JavaScript (basic)</span></div>
         </div>
-      </div>
-      <div class="langs">
-        <span class="label">// languages</span>
-        <span>Italian <em>native</em></span>
-        <span>Polish <em>native</em></span>
-        <span>English <em>fluent</em></span>
-        <span>Spanish <em>basic</em></span>
-      </div>
-    </section>
-
-    <!-- ============ PASSIONS ============ -->
-    <section id="passions" class="section">
-      <p class="label">// 04</p>
-      <h2>Off the <span class="accent">clock</span></h2>
-      <div class="grid grid--2">
-        <article class="card card--passion">
-          <p class="label label--cyan">&gt; module: automotive</p>
-          <h3>Automotive</h3>
-          <p>Cars are where engineering gets physical. I keep my own Audi TT Mk2 running by hand: if it needs work, I'm under the hood.</p>
-          <ul>
-            <li>Parts sourcing and ordering</li>
-            <li>Hands-on maintenance and repairs</li>
-            <li>Engine servicing and upkeep</li>
-            <li>OBD diagnostics: reading fault codes, tracing the cause and clearing the issue for good</li>
-          </ul>
-          <a href="/automotive/" class="btn btn--outline">See more &rarr;</a>
-        </article>
-        <article class="card card--passion">
-          <p class="label label--cyan">&gt; module: hardware</p>
-          <h3>PC building & restoring</h3>
-          <p>I built my own PC from scratch and enjoy maintaining, upgrading and bringing old hardware back to life.</p>
-          <ul>
-            <li>Custom PC build: parts selection, assembly, tuning</li>
-            <li>Laptop revivals with custom Windows builds like ReviOS: lighter, faster, debloated</li>
-            <li>Maintenance and repair: cleaning, thermals, part swaps</li>
-          </ul>
-          <a href="/hardware/" class="btn btn--outline">See more &rarr;</a>
-        </article>
+        <div class="card">
+          <h4>Languages</h4>
+          <div class="chips"><span>Italian · native</span><span>Polish · native</span><span>English · fluent</span><span>Spanish · basic</span></div>
+        </div>
       </div>
     </section>
 
     <!-- ============ CONTACT ============ -->
     <section id="contact" class="section section--contact">
-      <p class="label">// 05</p>
+      <p class="label">// 04</p>
       <h2>Open a <span class="accent">connection</span></h2>
       <p class="lead">Open to roles in data analytics, technical operations and AI automation, in Milan or abroad.</p>
       <div class="hero__buttons">
-        <a href="mailto:olivier.zygner@outlook.it" class="btn btn--yellow">Email me</a>
+        <button type="button" class="btn btn--yellow" id="email-btn" data-user="olivier.zygner" data-domain="outlook.it">Email me</button>
+        <span class="email-reveal" id="email-reveal" hidden><span id="email-text"></span> <button type="button" class="copy" id="email-copy">Copy</button></span>
         <a href="https://www.linkedin.com/in/olivier-zygner-aa906223b/" class="btn btn--outline" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://github.com/tl-olivier-zygner" class="btn btn--outline" target="_blank" rel="noopener">GitHub</a>
       </div>

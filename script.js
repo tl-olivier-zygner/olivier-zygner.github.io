@@ -38,3 +38,23 @@ const observer = new IntersectionObserver((entries) => {
   });
 }, { threshold: 0.1 });
 items.forEach((el) => observer.observe(el));
+
+// "Email me" button: reveal the address instead of opening a mail app.
+// The address is assembled here so it isn't sitting in the page as plain text.
+const emailBtn = document.getElementById("email-btn");
+if (emailBtn) {
+  const address = emailBtn.dataset.user + "@" + emailBtn.dataset.domain;
+  const reveal = document.getElementById("email-reveal");
+  const text = document.getElementById("email-text");
+  const copy = document.getElementById("email-copy");
+  emailBtn.addEventListener("click", () => {
+    text.textContent = address;
+    reveal.hidden = false;
+    emailBtn.hidden = true;
+  });
+  copy.addEventListener("click", () => {
+    const done = () => { copy.textContent = "Copied ✓"; setTimeout(() => (copy.textContent = "Copy"), 2000); };
+    if (navigator.clipboard) navigator.clipboard.writeText(address).then(done, () => {});
+    else done();
+  });
+}

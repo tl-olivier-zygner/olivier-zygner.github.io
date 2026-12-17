@@ -187,8 +187,6 @@ main { max-width: 1100px; margin: 0 auto; padding: 0 clamp(1rem, 5vw, 2rem); }
   background: var(--bg); border: 1px solid var(--line); color: var(--text);
 }
 .chips span:hover { border-color: var(--yellow); color: var(--yellow); }
-.langs { display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: baseline; margin-top: 2rem; font-weight: 600; }
-.langs em { color: var(--muted); font-style: normal; font-weight: 400; font-family: var(--font-mono); font-size: 0.9rem; }
 
 /* ===== Contact & footer ===== */
 .section--contact { padding-bottom: 5rem; }
@@ -220,3 +218,11 @@ main { max-width: 1100px; margin: 0 auto; padding: 0 clamp(1rem, 5vw, 2rem); }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* ===== Email reveal ===== */
+button.btn { border: 0; cursor: pointer; }
+.btn[hidden] { display: none; }
+.email-reveal { display: inline-flex; align-items: center; gap: 0.8rem; font-family: var(--font-mono); color: var(--yellow); padding: 0.6rem 1rem; border: 1px dashed var(--yellow); background: var(--panel); user-select: all; }
+.email-reveal[hidden] { display: none; }
+.email-reveal .copy { font-family: var(--font-mono); font-size: 0.85rem; color: var(--cyan); background: none; border: 1px solid var(--cyan); padding: 0.1rem 0.6rem; cursor: pointer; user-select: none; }
+.email-reveal .copy:hover { background: var(--cyan); color: var(--bg); }
