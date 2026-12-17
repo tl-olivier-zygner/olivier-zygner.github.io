@@ -2,7 +2,7 @@
 
 My personal website: work life, what I build, skills and passions.
 
-Plain HTML + CSS + a little JavaScript, hosted for free on GitHub Pages.
+Plain HTML + CSS + a little JavaScript, built with the help of Claude Code and hosted for free on GitHub Pages.
 
 | File | What it does |
 |---|---|
